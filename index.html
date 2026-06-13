@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Rating Analyzer</title>
+    <link rel="stylesheet" href="movie.css" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🎬 Movie Rating Analyzer</h1>
+
+        <!-- Action Button -->
+        <div class="action">
+            <button onclick="analyzeMovie()">Analyze Movies</button>
+        </div>
+
+        <!-- Summary Cards -->
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Movies</h3>
+                <p id="totalMovies">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Average Rating</h3>
+                <p id="avgRating">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Highest Rated Movie</h3>
+                <p id="topMovie">-</p>
+            </div>
+
+        </div>
+
+        <!-- Filtered Movies -->
+        <div class="section">
+            <h2>Movies with </h2>
+            <ul id="topRatedList"></ul>
+        </div>
+
+    </div>
+
+    <script src="movie.js"></script>
+</body>
+
+</html>
